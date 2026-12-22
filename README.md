@@ -8,3 +8,20 @@ Premium gym demo website built to show fitness club owners what their online pre
 - Security headers: CSP, nosniff, frame protection
 
 Demo content is labelled as such (trainers, pricing, testimonials, contact details) and is replaced with the client's real details on purchase.
+
+## Screenshots
+
+Real screens from the running site (live: https://iron-district-kohl.vercel.app):
+
+![Home](docs/screenshots/home.svg)
+
+*Homepage.*
+
+![Programs](docs/screenshots/programs.svg)
+
+*Filterable training programs.*
+
+![Membership](docs/screenshots/membership.svg)
+
+*Membership plans.*
+
